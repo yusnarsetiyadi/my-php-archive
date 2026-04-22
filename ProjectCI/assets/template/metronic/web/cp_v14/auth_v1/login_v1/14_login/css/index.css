@@ -1,0 +1,31 @@
+/* .form-outline {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.form-control {
+    padding: 0.75rem 0.75rem 0.75rem 0.75rem;
+}
+
+.form-label {
+    position: absolute;
+    top: 50%;
+    left: 0.75rem;
+    transform: translateY(-50%);
+    transition: all 0.2s ease;
+    font-size: 1rem;
+    color: #6c757d;
+    pointer-events: none;
+}
+
+.form-control:focus ~ .form-label,
+.form-control:not(:placeholder-shown) ~ .form-label {
+    top: -0.5rem;
+    left: 0.75rem;
+    font-size: 0.75rem;
+    color: #007bff;
+}
+
+.form-control::placeholder {
+    color: transparent;
+} */
